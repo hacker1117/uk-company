@@ -1,5 +1,147 @@
-export const translations = {
-  en: {
+export interface TranslationStructure {
+  nav: {
+    home: string;
+    solutions: string;
+    products: string;
+    about: string;
+    contact: string;
+  };
+  home: {
+    hero: {
+      title: string;
+      subtitle: string;
+      ctaConsult: string;
+      ctaTry: string;
+    };
+    business: {
+      title: string;
+      consulting: {
+        title: string;
+        description: string;
+      };
+      saas: {
+        title: string;
+        description: string;
+      };
+    };
+    trust: {
+      title: string;
+      expertise: {
+        title: string;
+        description: string;
+      };
+      innovation: {
+        title: string;
+        description: string;
+      };
+      practical: {
+        title: string;
+        description: string;
+      };
+    };
+  };
+  solutions: {
+    title: string;
+    subtitle: string;
+    services: {
+      title: string;
+      strategy: {
+        title: string;
+        description: string;
+      };
+      custom: {
+        title: string;
+        description: string;
+      };
+      training: {
+        title: string;
+        description: string;
+      };
+    };
+    advantages: {
+      title: string;
+      cost: {
+        title: string;
+        description: string;
+      };
+      security: {
+        title: string;
+        description: string;
+      };
+    };
+    cta: string;
+  };
+  products: {
+    title: string;
+    subtitle: string;
+    features: {
+      title: string;
+      automation: {
+        title: string;
+        description: string;
+      };
+      intelligence: {
+        title: string;
+        description: string;
+      };
+      integration: {
+        title: string;
+        description: string;
+      };
+    };
+    waitlist: {
+      title: string;
+      description: string;
+      placeholder: string;
+      button: string;
+    };
+  };
+  about: {
+    title: string;
+    vision: {
+      title: string;
+      description: string;
+    };
+    team: {
+      title: string;
+      description: string;
+    };
+    values: {
+      title: string;
+      innovation: string;
+      pragmatic: string;
+      excellence: string;
+    };
+  };
+  contact: {
+    title: string;
+    subtitle: string;
+    form: {
+      name: string;
+      email: string;
+      company: string;
+      message: string;
+      submit: string;
+      namePlaceholder: string;
+      emailPlaceholder: string;
+      companyPlaceholder: string;
+      messagePlaceholder: string;
+    };
+    info: {
+      title: string;
+      email: string;
+      address: string;
+      social: string;
+    };
+  };
+  footer: {
+    company: string;
+    description: string;
+    rights: string;
+  };
+}
+
+const en: TranslationStructure = {
     nav: {
       home: "Home",
       solutions: "Solutions",
@@ -140,8 +282,9 @@ export const translations = {
       description: "Empowering businesses with AI",
       rights: "All rights reserved",
     },
-  },
-  zh: {
+};
+
+const zh: TranslationStructure = {
     nav: {
       home: "首页",
       solutions: "解决方案",
@@ -282,8 +425,12 @@ export const translations = {
       description: "用 AI 赋能企业",
       rights: "版权所有",
     },
-  },
-} as const;
+  };
+
+export const translations = {
+  en,
+  zh,
+};
 
 export type Locale = keyof typeof translations;
-export type TranslationKeys = typeof translations.en;
+export type TranslationKeys = TranslationStructure;

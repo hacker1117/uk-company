@@ -27,7 +27,7 @@ export function I18nProvider({ children }: { children: React.ReactNode }) {
     localStorage.setItem("locale", newLocale);
   };
 
-  const value = {
+  const value: I18nContextType = {
     locale,
     setLocale,
     t: translations[locale],
