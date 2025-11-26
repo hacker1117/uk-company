@@ -73,7 +73,7 @@ export default function Contact() {
                         Message Sent Successfully!
                       </h3>
                       <p className="text-muted-foreground">
-                        Thank you for reaching out. We'll get back to you
+                        Thank you for reaching out. We&apos;ll get back to you
                         shortly.
                       </p>
                     </div>

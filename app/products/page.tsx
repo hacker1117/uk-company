@@ -167,7 +167,7 @@ export default function Products() {
                 <div className="flex items-center justify-center gap-2 text-primary">
                   <CheckCircle2 className="h-5 w-5" />
                   <span className="font-medium">
-                    Thanks for joining! We'll be in touch soon.
+                    Thanks for joining! We&apos;ll be in touch soon.
                   </span>
                 </div>
               ) : (
